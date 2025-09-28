@@ -1,0 +1,69 @@
+.contact-section {
+  background: #fff8e7;
+  padding: 48px 16px;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 2.2rem;
+  color: #6b2737;
+  margin-bottom: 24px;
+  font-family: 'Merriweather', serif;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 28px 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.contact-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.contact-form button {
+  background: #6b2737;
+  color: #ffd700;
+  border: none;
+  padding: 10px 0;
+  border-radius: 6px;
+  font-size: 16px;
+  width: 100%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.contact-form button:hover {
+  background: #8c3a4a;
+}
+
+.contact-success {
+  color: #388e3c;
+  font-size: 1.1rem;
+  margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+  .contact-form {
+    padding: 14px 4px;
+    max-width: 98vw;
+  }
+}
